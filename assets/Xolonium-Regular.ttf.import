@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://cqptetxicm7dd"
-path="res://.godot/imported/Xolonium-Regular.ttf-fe61729fac0100d0c15d9951b5136e21.fontdata"
+uid="uid://w55pi2juo86p"
+path="res://.godot/imported/Xolonium-Regular.ttf-019a410794f70e8830282781b6a19e7a.fontdata"
 
 [deps]
 
-source_file="res://ui/fonts/Xolonium-Regular.ttf"
-dest_files=["res://.godot/imported/Xolonium-Regular.ttf-fe61729fac0100d0c15d9951b5136e21.fontdata"]
+source_file="res://assets/Xolonium-Regular.ttf"
+dest_files=["res://.godot/imported/Xolonium-Regular.ttf-019a410794f70e8830282781b6a19e7a.fontdata"]
 
 [params]
 
